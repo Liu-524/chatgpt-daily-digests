@@ -1,0 +1,36 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "Agent oversight, coordination costs, and the protein design feedback loop",
+    "summary": "Three research leads on evaluation gates, asynchronous agent teams, and where experimental evidence enters protein design.",
+    "items": [
+      {
+        "topic": "Agent alignment",
+        "title": "Anthropic proposes an evaluation window for self-improvement",
+        "source": "Dario Amodei · policy essay",
+        "source_date": "2026-11-30",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "finding": "Anthropic announced an experimental 14-day delay before using a newly trained frontier model to improve future model capabilities.",
+        "relevance": "A concrete research question is which independent red-team findings and defensive checks should determine whether a gate opens."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Asynchronous agent teams report a better cost–latency trade-off",
+        "source": "Lin et al. · arXiv preprint",
+        "source_date": "2026-11-30",
+        "url": "https://arxiv.org/abs/2611.40631",
+        "finding": "MASA adapts team structure and model assignments as work runs. The authors report improved trade-offs on AIME25, GPQA, and SciCode.",
+        "relevance": "A harder test would compare completion rates and full costs against strong fixed teams on long-running tasks with real dependencies."
+      },
+      {
+        "topic": "Protein design",
+        "title": "A review puts experimental measurements inside the design loop",
+        "source": "Yeh, Ganesan, and Ferguson · journal review",
+        "source_date": "2026-11-27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103367/",
+        "finding": "The review compares where quantitative measurements inform design, including model adaptation and iterative feedback, and identifies application-relevant properties as a persistent bottleneck.",
+        "relevance": "For harness research, a useful evaluation measures whether experimental feedback improves a prespecified benign outcome per assay or iteration."
+      }
+    ]
+  }
+]
