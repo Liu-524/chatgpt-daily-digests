@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Agent oversight, team handoffs, and protein stability",
+    "summary": "Three preprints test where agent and protein-design evaluations can miss important failures.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "A supervisor can block legitimate work",
+        "source": "Alevcan et al. · arXiv preprint",
+        "source_date": "2026-11-30",
+        "url": "https://arxiv.org/abs/2612.00080",
+        "finding": "In one controlled setup, an independent supervisor cut attack success from 86% to 22%, while safe task completion was just 8%. A revised supervisor reached 77% safe completion there, with no gain on AgentDojo.",
+        "relevance": "Track safe completion alongside attack blocking."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Good task scores can hide fragile handoffs",
+        "source": "Kaissis and Hölzl · arXiv preprint",
+        "source_date": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.01514",
+        "finding": "The study tested 2,560 handoffs. In one model’s runs, replacement agents succeeded 100% of the time when key constraints were shared and 45.6% when they were omitted.",
+        "relevance": "Score team handoffs separately from end-task success."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Stability rankings need their own validation",
+        "source": "Ren, Chen, and Huo · bioRxiv preprint",
+        "source_date": "2026-12-02",
+        "url": "https://doi.org/10.64898/2026.12.01.770148",
+        "finding": "Across experimental benchmarks, the study improved stability rankings for several pretrained models, while models already trained on stability performed worse.",
+        "relevance": "Validate folding stability, expression, and binding as separate outcomes."
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "title": "Agent oversight, coordination costs, and the protein design feedback loop",
     "summary": "Three research leads on evaluation gates, asynchronous agent teams, and where experimental evidence enters protein design.",
