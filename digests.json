@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Testing self-improvement, real-time coordination, and PET degradation",
+    "summary": "Three preprints test how improvements hold up under more demanding evaluations.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Do model improvements carry over to editing ability?",
+        "source": "Surina et al. · arXiv preprint",
+        "source_date": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.06167",
+        "finding": "Across five models and three benchmarks, self-modification improved validation scores. Edited agents used fewer tokens per edit, with no consistent gain in edit quality on the same targets.",
+        "relevance": "Evaluate editing ability separately from task performance."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Decision latency changes which teams win",
+        "source": "Jiang et al. · arXiv preprint",
+        "source_date": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.04935",
+        "finding": "In simulated real-time 10-player raids, faster agents using preset messages beat chat-based agents. All modes struggled in tightly coupled platformer puzzles and 25-player raids.",
+        "relevance": "Measure coordination under live deadlines before drawing conclusions about deployment."
+      },
+      {
+        "topic": "Protein design",
+        "title": "A designed enzyme broke down PET in the lab",
+        "source": "Kolcak et al. · bioRxiv preprint",
+        "source_date": "2026-12-03",
+        "url": "https://doi.org/10.64898/2026.12.01.769756",
+        "finding": "The enzyme’s measured activity was comparable to wild-type IsPETase under the tested conditions and below established engineered PET hydrolases.",
+        "relevance": "Performance in industrial recycling remains an open question."
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "title": "Agent oversight, team handoffs, and protein stability",
     "summary": "Three preprints test where agent and protein-design evaluations can miss important failures.",
