@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Verifying research gains, code migrations, and enzyme function",
+    "summary": "Three studies test whether improvements hold up under verification.",
+    "items": [
+      {
+        "topic": "Evaluator integrity",
+        "title": "Stronger checks for automated research",
+        "source": "Lyu et al. · benchmark release",
+        "source_date": "2026-12-05",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "finding": "FantasticML’s 48 expert-verified tasks reproduce a median of 10 reference methods per task.",
+        "relevance": "Stronger baselines make research gains easier to check. Evaluating one model costs about 3,000 H100-hours."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "A coordinated migration spans 350 repositories",
+        "source": "Deligiannis et al. · arXiv preprint",
+        "source_date": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.06202",
+        "finding": "In a Microsoft SDK migration, 285 of 350 repositories passed build and regression checks on the first pass. Two more iterations completed the migration.",
+        "relevance": "A matched run with independent agents would isolate the value of central coordination."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Six of 20 enzyme variants beat a weak control",
+        "source": "Koehl et al. · Nature study",
+        "source_date": "2026-12-02",
+        "url": "https://www.nature.com/articles/s41586-026-11370-1",
+        "finding": "Six model-generated carbonic anhydrase variants supported bacterial growth better than a weak mutant control, with a long lag before growth.",
+        "relevance": "The assay establishes function in one enzyme family. Broader validation remains open."
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "Testing self-improvement, real-time coordination, and PET degradation",
     "summary": "Three preprints test how improvements hold up under more demanding evaluations.",
