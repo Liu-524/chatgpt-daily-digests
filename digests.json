@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Safer tool use, cheaper team design, and a protein imaging test",
+    "summary": "Today’s results track three trade-offs: agent safety and latency, team design cost and accuracy, and the gap between protein binding and imaging.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "A runtime guard reduced benchmark attack success",
+        "source": "Zhu et al. · arXiv preprint",
+        "source_date": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.06137",
+        "finding": "On AgentDojo, PrismGuard cut attack success from 36.58% to 8.26%, with 89.41% benign utility and a mean guard wait of 138.7 ms.",
+        "relevance": "The benchmark measures safety, legitimate task performance, and latency together."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Reusable team workflows lowered search cost",
+        "source": "Ahmed et al. · arXiv preprint",
+        "source_date": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.03298",
+        "finding": "ReMAS reached 69.0% pass@1 on FullStackBench versus 69.5% for the strongest baseline. Two baselines used 2.9–3.4 times as many workflow-search tokens.",
+        "relevance": "These savings apply to workflow design. Production execution costs remain open."
+      },
+      {
+        "topic": "Protein design",
+        "title": "A designed protein reached tumors in mice",
+        "source": "Rathbun et al. · Journal of Nuclear Medicine study",
+        "source_date": "2026-12-03",
+        "url": "https://doi.org/10.2967/jnumed.126.273422",
+        "finding": "Three designed proteins bound HER2 in lab tests. The lead showed rapid tumor uptake and favorable tumor-to-blood contrast relative to negative controls in mice.",
+        "relevance": "Human imaging performance remains untested."
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "Verifying research gains, code migrations, and enzyme function",
     "summary": "Three studies test whether improvements hold up under verification.",
