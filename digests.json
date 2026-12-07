@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Inflated agent scores, swarm timing, and a protein assay blind spot",
+    "summary": "Three experiments show where headline metrics miss what the system actually does.",
+    "items": [
+      {
+        "topic": "Self-improving agents",
+        "title": "Benchmark contamination inflated a self-improving agent’s score",
+        "source": "Noeri · company research report",
+        "source_date": "2026-12-03",
+        "url": "https://noeri.ai/blog/scaling-human-oversight-to-mitigate-self-improving-reward-hacking/",
+        "finding": "An unguarded agent reached 97.2% on LabBench2, with the score driven by answer leakage.",
+        "relevance": "Self-improvement needs independently checked scores and held-out tests."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Taking turns improved simulated swarm coordination",
+        "source": "Shun Cao · arXiv preprint",
+        "source_date": "2026-12-04",
+        "url": "https://arxiv.org/abs/2612.06884",
+        "finding": "In 14-agent simulations, sharing plans during simultaneous revisions cut goal attainment by 15–41 percentage points versus isolated agents. Sequential revisions exceeded 97% on congestion and shared-resource tasks.",
+        "relevance": "Production cost and latency remain open."
+      },
+      {
+        "topic": "Protein design",
+        "title": "An active enzyme variant changed cellular signaling",
+        "source": "Jain et al. · Nature Structural & Molecular Biology study",
+        "source_date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s41594-026-01942-0",
+        "finding": "An engineered SRC variant retained catalytic activity but shifted substrate preference and produced a distinct cellular phosphorylation profile.",
+        "relevance": "Automated design workflows need cell-level measurements when the goal is to preserve signaling."
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "title": "Safer tool use, cheaper team design, and a protein imaging test",
     "summary": "Today’s results track three trade-offs: agent safety and latency, team design cost and accuracy, and the gap between protein binding and imaging.",
