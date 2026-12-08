@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Model repair audits, rescue swarms, and enzyme screening",
+    "summary": "Three studies test whether gains hold under closer measurement.",
+    "items": [
+      {
+        "topic": "Self-improving agents",
+        "title": "One model repair passed a strict audit",
+        "source": "Liu et al. · arXiv benchmark preprint",
+        "source_date": "2026-12-04",
+        "url": "https://arxiv.org/abs/2612.06726",
+        "finding": "In AWE-bench, four of 69 runs met every numerical repair criterion. One also passed the strict audit by an LLM judging panel.",
+        "relevance": "Improvement scores need a separate, clearly specified audit."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Decentralized rescue cut simulated costs",
+        "source": "Zhu et al. · arXiv preprint",
+        "source_date": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.06455",
+        "finding": "In a 128-drone wildfire simulation, decentralized drones rescued 79% of victims versus 41% with smaller-model coordinators. At 1,024 drones, NatureSwarm came within three percentage points of a frontier coordinator at under one-third the API cost.",
+        "relevance": "Field performance remains untested."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Screening found a faster enzyme for RNA research",
+        "source": "Wang et al. · Nature Methods study",
+        "source_date": "2026-12-07",
+        "url": "https://www.nature.com/articles/s41592-026-03365-7",
+        "finding": "Two rounds of screening covered 1,273 variants. The lead reached 13 times the original enzyme’s catalytic efficiency.",
+        "relevance": "Improved demethylation in cultured human cells confirmed a gain beyond the screening assay."
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "Inflated agent scores, swarm timing, and a protein assay blind spot",
     "summary": "Three experiments show where headline metrics miss what the system actually does.",
