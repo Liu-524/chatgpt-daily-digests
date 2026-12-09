@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Self-improvement limits, research agent costs, and selective cancer-cell labeling",
+    "summary": "Today’s studies test whether gains carry over to self-modification, research workflows, and cell assays.",
+    "items": [
+      {
+        "topic": "Self-improving agents",
+        "title": "Self-modification brought no net gain",
+        "source": "Ning et al. · arXiv benchmark preprint",
+        "source_date": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10785",
+        "finding": "Across 48 projects, letting agents modify their own optimizer brought no net gain over a fixed optimizer. Transfer improved 22 of 42 downstream comparisons.",
+        "relevance": "Research performance alone gives limited evidence of reliable self-improvement."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Research agents won more often at higher cost",
+        "source": "Wu et al. · arXiv preprint",
+        "source_date": "2026-12-06",
+        "url": "https://arxiv.org/abs/2612.09905",
+        "finding": "ResearchWorld beat Claude Code on nine of ten tasks under a judge that audited code and traces, with one tie. Runs averaged 11 versus seven hours and $60.80 versus $11.50 at API list prices.",
+        "relevance": "The quality comparison leaves cost-matched performance open."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Designed binders selectively labeled cancer cells",
+        "source": "Horst et al. · bioRxiv preprint",
+        "source_date": "2026-12-08",
+        "url": "https://doi.org/10.64898/2026.12.03.771211",
+        "finding": "Designed proteins bound HER2 at submicromolar affinity. Covalent versions selectively labeled cultured cells that overexpress HER2.",
+        "relevance": "The cell assay tested selectivity beyond binding alone."
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "Model repair audits, rescue swarms, and enzyme screening",
     "summary": "Three studies test whether gains hold under closer measurement.",
