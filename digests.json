@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Safety monitors, swarm visibility, and a faster artificial enzyme",
+    "summary": "Three studies test safeguards, coordination, and enzyme performance against direct comparisons.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Reliable monitors can fail after an agent changes",
+        "source": "Bok and Sun · arXiv preprint",
+        "source_date": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.14846",
+        "finding": "Some safety monitors fell to chance or worse on a different model or environment. Testing on up to 20 labeled examples outperformed indirect predictors in these experiments.",
+        "relevance": "Monitor reuse needs fresh evidence, including whether alerts arrive in time."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Limited sharing beat full visibility at equal token budgets",
+        "source": "Cao et al. · arXiv preprint",
+        "source_date": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10221",
+        "finding": "On one ALE-Bench task, 32 agents with three visible peers each scored 0.713 on held-out tests versus 0.697 with full visibility and 0.642 working independently, at 800,000 output tokens per agent.",
+        "relevance": "Broader task coverage remains open."
+      },
+      {
+        "topic": "Protein design",
+        "title": "An artificial enzyme approached the natural rate",
+        "source": "Lee et al. · Nature study",
+        "source_date": "2026-12-09",
+        "url": "https://www.nature.com/articles/s41586-026-11414-6",
+        "finding": "A rationally designed enzyme cleared superoxide at 80% of the bovine enzyme’s measured rate constant and protected cultured human cells from damage.",
+        "relevance": "Catalytic speed and cell protection provide separate benchmarks for automated design."
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "Self-improvement limits, research agent costs, and selective cancer-cell labeling",
     "summary": "Today’s studies test whether gains carry over to self-modification, research workflows, and cell assays.",
