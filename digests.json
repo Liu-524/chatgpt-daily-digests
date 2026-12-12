@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Fewer harmful updates, faster agent teams, and higher enzyme yield",
+    "summary": "Three studies measure regressions, runtime, and lab performance alongside headline gains.",
+    "items": [
+      {
+        "topic": "Self-improving agents",
+        "title": "An acceptance test filtered harmful updates",
+        "source": "Maureese Williams · arXiv preprint",
+        "source_date": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12330",
+        "finding": "In synthetic rule-inference tasks, 10 of 117 accepted updates hurt performance in their own task area, versus 58 of 210 under one cheaper rule.",
+        "relevance": "The test reduced regressions without increasing overall learning gains."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Role-specific memory sped up a planning benchmark",
+        "source": "Liu et al. · arXiv preprint",
+        "source_date": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17124",
+        "finding": "On AutoGen’s ALFWorld benchmark, RoMem scored 63.43 versus 48.51 without memory, using 3.88 versus 6.64 million tokens and 5,590 versus 23,200 seconds.",
+        "relevance": "Production gains remain untested."
+      },
+      {
+        "topic": "Protein design",
+        "title": "A light-driven enzyme improved on two lab measures",
+        "source": "Kano et al. · Angewandte Chemie study",
+        "source_date": "2026-12-11",
+        "url": "https://doi.org/10.1002/anie.2462540",
+        "finding": "Computational stabilization raised protein yield about sevenfold. Subsequent variant testing raised catalytic turnover from 7.6 to 32.3.",
+        "relevance": "Measuring yield and turnover separately shows which bottleneck each design change addressed."
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "Safety monitors, swarm visibility, and a faster artificial enzyme",
     "summary": "Three studies test safeguards, coordination, and enzyme performance against direct comparisons.",
