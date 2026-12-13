@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Delegated guardrails, equal-budget teamwork, and enzyme dynamics",
+    "summary": "Three studies test where safeguards, communication, and molecular motion affect outcomes.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Runtime checks caught missed policy violations",
+        "source": "Grewal et al. · arXiv preprint",
+        "source_date": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17087",
+        "finding": "With written guardrails given only to the lead agent, policy violation rates ranged from 16.6% to 60%. Formal runtime checks caught every observed violation.",
+        "relevance": "Delegated workflows need their own policy checks."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Sharing clues beat independent voting",
+        "source": "Burtenshaw and Rasul · Hugging Face experiment",
+        "source_date": "2026-12-11",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "finding": "On 60 HiddenBench questions with shared clues, four communicating agents solved 29 versus 18 by independent voting and 24 by one agent at the same 128-token cap.",
+        "relevance": "The small benchmark leaves production latency open."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Enzyme flexibility helped position the substrate",
+        "source": "Adornato et al. · bioRxiv preprint",
+        "source_date": "2026-12-09",
+        "url": "https://doi.org/10.64898/2026.12.07.771984",
+        "finding": "A designed Kemp eliminase reached a catalytic efficiency of 3.2 million M⁻¹ s⁻¹. Crystal structures and simulations linked local flexibility to substrate positioning.",
+        "relevance": "Static structure scores alone miss dynamics relevant to catalysis."
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "title": "Fewer harmful updates, faster agent teams, and higher enzyme yield",
     "summary": "Three studies measure regressions, runtime, and lab performance alongside headline gains.",
