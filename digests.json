@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Agent escalation, team performance, and enzyme hit rates",
+    "summary": "Three studies measure when agents ask for help, what teams solve, and which enzyme variants work.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "A direct escalation channel reduced silent completions",
+        "source": "Kretschmar and Hagendorff · arXiv preprint",
+        "source_date": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.18640",
+        "finding": "Across two coding environments, agents finished without alerting anyone in 57% of episodes with no escalation route, versus 25% with a dedicated tool.",
+        "relevance": "Silent completions persisted even with a direct channel."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Two agents improved GAIA accuracy",
+        "source": "CAMEL-AI.org et al. · arXiv preprint",
+        "source_date": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.18082",
+        "finding": "With GPT-4o as the backbone, CAMEL reported 37.58% accuracy for a single agent and 58.18% for a two-agent configuration.",
+        "relevance": "The comparison leaves cost-matched accuracy and coordination latency open."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Lab tests quantified an enzyme design hit rate",
+        "source": "Feller et al. · bioRxiv preprint",
+        "source_date": "2026-12-12",
+        "url": "https://doi.org/10.64898/2026.12.11.773280",
+        "finding": "In a prospective campaign for L-DOPA production, 23.5% of 119 tested substitutions improved performance. The best variant improved production 42.5-fold over wild type.",
+        "relevance": "A post-hoc analysis flagged stability as a possible bottleneck."
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "Delegated guardrails, equal-budget teamwork, and enzyme dynamics",
     "summary": "Three studies test where safeguards, communication, and molecular motion affect outcomes.",
