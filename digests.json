@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Agent safety judges, robot coordination, and enzyme tunnel predictions",
+    "summary": "Three studies compare safety judgments, coordination overhead, and structural predictions against benchmarks.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Specialized safety judges reached about 85% F1",
+        "source": "Chen et al. · arXiv preprint",
+        "source_date": "2026-12-12",
+        "url": "https://arxiv.org/abs/2612.19660",
+        "finding": "Across five agent checkpoints, the two leading decision models averaged 84.22% and 84.96% F1, over 16 percentage points above specialized guardrails.",
+        "relevance": "Frontier judges still performed better on complex tool calls and external content."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Asynchronous robot planning cut coordination overhead",
+        "source": "Yang et al. · arXiv preprint",
+        "source_date": "2026-12-12",
+        "url": "https://arxiv.org/abs/2612.19615",
+        "finding": "In 15-robot simulations, SHAPE averaged higher task completion than centralized planning, with 37.5% less agent waiting and 49.5% fewer messages.",
+        "relevance": "Physical deployment remains untested."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Predicted structures missed some enzyme tunnels",
+        "source": "Špačková et al. · Frontiers in Chemistry study",
+        "source_date": "2026-12-11",
+        "url": "https://doi.org/10.3389/fchem.2026.1935740",
+        "finding": "AlphaFill reproduced about 85% of experimentally observed P450 tunnels. Median residue overlap was 0.44 by Dice similarity versus 0.90 between experimental structures.",
+        "relevance": "Static models can miss alternate routes relevant to substrate access."
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "Agent escalation, team performance, and enzyme hit rates",
     "summary": "Three studies measure when agents ask for help, what teams solve, and which enzyme variants work.",
