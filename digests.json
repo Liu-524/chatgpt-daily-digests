@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Grader audits, single-agent baselines, and protein shape changes",
+    "summary": "Three studies test whether evaluation, coordination, and design predictions hold up under direct comparison.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "The best grader auditor succeeded on 57.5% of attempts",
+        "source": "Shi et al. · arXiv benchmark preprint",
+        "source_date": "2026-12-14",
+        "url": "https://arxiv.org/abs/2612.22670",
+        "finding": "Across 40 software environments, the leading agent identified the exact set of tests that wrongly rejected valid solutions in 57.5% of attempts, at $111 per audit.",
+        "relevance": "Hands-off auditing remains unreliable in these environments."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Optimized single agents matched teams on newer models",
+        "source": "Ruiz Luyten et al. · arXiv preprint",
+        "source_date": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.28759",
+        "finding": "With Sonnet 5 and Gemini 3.8 Flash, solo systems matched or beat teams across tested tasks, with up to threefold reductions in cost and median latency.",
+        "relevance": "Teams sometimes led on older or weaker models."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Lab tests confirmed five of six predicted shape shifts",
+        "source": "Schmidt et al. · bioRxiv preprint",
+        "source_date": "2026-12-14",
+        "url": "https://doi.org/10.64898/2026.12.11.773289",
+        "finding": "After computationally screening 190 MAD2 positions, researchers tested six selected variants. Five shifted the balance between shapes as predicted.",
+        "relevance": "The validation covers one protein and six selected variants."
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "title": "Agent safety judges, robot coordination, and enzyme tunnel predictions",
     "summary": "Three studies compare safety judgments, coordination overhead, and structural predictions against benchmarks.",
