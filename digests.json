@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Bohan’s Research Digest — December 20, 2026",
+    "summary": "This issue looks at how well researchers understand agent decisions, when software agent teams outperform solo agents, and what lab assays revealed about designed proteins.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Researchers struggled to identify their agents’ decisions",
+        "source": "OpenAI · company research report",
+        "source_date": "2026-12-18",
+        "url": "https://openai.com/index/human-oversight-of-ai-research/",
+        "finding": "Across 94 researchers, 45% of attempted answers about their own Codex sessions were correct.",
+        "relevance": "The retrospective quiz measures what researchers could recall, leaving real-time understanding untested."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Agensh 1.5 compares 16 agents with one",
+        "source": "Ting Song et al. · arXiv preprint",
+        "source_date": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.26966",
+        "finding": "On five ProgramBench tasks, 16 agents generally reached higher pass rates at comparable token budgets. At 96 agent-hours, teams ran six hours versus 96 solo.",
+        "relevance": "Solo agents remained competitive at early checkpoints."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Designed β-barrels take hours to settle after binding",
+        "source": "Ekaterina Pyatova et al. · bioRxiv preprint",
+        "source_date": "2026-12-18",
+        "url": "https://doi.org/10.64898/2026.12.16.774607",
+        "finding": "Lab measurements found that a designed barrel captured its target peptide before taking hours to settle into a stable complex.",
+        "relevance": "Binding speed alone can overstate how quickly a design reaches its final state."
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "Grader audits, single-agent baselines, and protein shape changes",
     "summary": "Three studies test whether evaluation, coordination, and design predictions hold up under direct comparison.",
