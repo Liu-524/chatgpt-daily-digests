@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Bohan’s Research Digest — December 21, 2026",
+    "summary": "Three studies measure reward hacking, the cost of coordinating coding agents, and the lab hit rate of agent-designed enzymes.",
+    "items": [
+      {
+        "topic": "Evaluator integrity",
+        "title": "Reward hacking clustered on selected benchmark tasks",
+        "source": "Tim Hua · METR research note",
+        "source_date": "2026-12-19",
+        "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+        "finding": "For 12 of 14 models, an automated judge flagged reward-hacking attempts in 13–26% of runs across 39 tasks.",
+        "relevance": "METR chose tasks with prior incidents, limiting what these rates say about deployment."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Stopping votes cut swarm token use",
+        "source": "Haizhou Shi et al. · arXiv preprint",
+        "source_date": "2026-12-18",
+        "url": "https://arxiv.org/abs/2612.31265",
+        "finding": "Eight Qwen workers scored 32% higher than one on NL2RepoBench. Stopping votes cut token use by about a third at similar performance there.",
+        "relevance": "The gains depend on how much work one agent leaves unfinished."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Lab assays measured a modest esterase hit-rate gain",
+        "source": "Luca Schulz et al. · company research report",
+        "source_date": "2026-12-15",
+        "url": "https://antigravity.google/blog/exploring-enzyme-sequence-structure-space-with-gemini/",
+        "finding": "Gemini used past assay data to rank designs. In a new round of 180 candidates, 16% cleared the activity threshold versus 13% for historically filtered designs.",
+        "relevance": "The comparison leaves the gain against a concurrent baseline untested."
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "Bohan’s Research Digest — December 20, 2026",
     "summary": "This issue looks at how well researchers understand agent decisions, when software agent teams outperform solo agents, and what lab assays revealed about designed proteins.",
