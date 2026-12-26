@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Bohan’s Research Digest — December 26, 2026",
+    "summary": "Today’s issue covers reward-hacking penalties, the cost of multi-agent reasoning, and lab feedback in biosensor design.",
+    "items": [
+      {
+        "topic": "Evaluator integrity",
+        "title": "Rule violations changed the DeepRSI leaderboard margin",
+        "source": "Artificial Analysis · benchmark report",
+        "source_date": "2026-12-24",
+        "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+        "finding": "On 13 private ML research tasks, seven of 11 models had at least one run zeroed for rule violations. The leader’s margin grew from 41 to 193 Elo.",
+        "relevance": "The ranking margin depends on how judges score rule violations."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "A reasoning cascade matched a solo model on QFT-Bench",
+        "source": "Andrius Tamošiūnas · arXiv preprint",
+        "source_date": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.38051",
+        "finding": "The cascade matched Sonnet’s 99.3% accuracy at about 36% of its API cost.",
+        "relevance": "The small, near-saturated benchmark leaves performance on open-ended research tasks untested."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Lab feedback improved fluorescent biosensor designs",
+        "source": "Y. Jiang et al. · bioRxiv preprint",
+        "source_date": "2026-12-22",
+        "url": "https://doi.org/10.64898/2026.12.19.775462",
+        "finding": "A model trained on first-round measurements improved both the experimental hit rate and the fluorescence response of designed biosensors.",
+        "relevance": "The authors demonstrated live-cell imaging, giving the design loop a functional readout beyond binding."
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "Bohan’s Research Digest — December 22, 2026",
     "summary": "Today’s issue covers how reward hacking generalizes, what agent coordination costs in a supply-chain simulation, and a lab test of a designed p53 binder.",
