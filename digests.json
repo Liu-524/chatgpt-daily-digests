@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Bohan’s Research Digest — December 27, 2026",
+    "summary": "Today’s issue covers benchmark grading errors, coding swarm costs, and candidate selection for enzyme assays.",
+    "items": [
+      {
+        "topic": "Evaluator integrity",
+        "title": "Official graders disagreed with expert-reviewed checks",
+        "source": "Fidian Team · arXiv technical report",
+        "source_date": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.39507",
+        "finding": "Across 20 benchmarks, official graders rejected 31% of solutions the reference review marked valid and accepted some it marked invalid.",
+        "relevance": "The disagreements reversed some model rankings. The reference review itself had an estimated 94% accuracy."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Self-managing teams beat fixed-size coding swarms",
+        "source": "Xinglang Zhang et al. · arXiv preprint",
+        "source_date": "2026-12-21",
+        "url": "https://arxiv.org/abs/2612.34628",
+        "finding": "On five ProgramBench rebuilds, self-managing teams averaged 8.9 points higher than fixed 32-agent teams at 43% lower cost.",
+        "relevance": "They overtook the 24-hour solo baseline in 75 minutes under the tested setup."
+      },
+      {
+        "topic": "Protein design",
+        "title": "EnzymeOS narrowed 5,000 designs to 96 candidates",
+        "source": "Waleed Osman et al. · bioRxiv preprint",
+        "source_date": "2026-12-26",
+        "url": "https://doi.org/10.64898/2026.12.17.774302",
+        "finding": "Computational screening reduced 5,000 generated enzyme sequences to a shortlist sized for one assay plate.",
+        "relevance": "The authors report no wet-lab assays, so the activity hit rate is unknown."
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "Bohan’s Research Digest — December 26, 2026",
     "summary": "Today’s issue covers reward-hacking penalties, the cost of multi-agent reasoning, and lab feedback in biosensor design.",
