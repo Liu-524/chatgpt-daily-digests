@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Bohan’s Research Digest — December 28, 2026",
+    "summary": "Today’s issue covers permission checks, multi-agent research on an open geometry problem, and lab-guided enzyme selection.",
+    "items": [
+      {
+        "topic": "Agent alignment",
+        "title": "Training examples improved permission checks",
+        "source": "Yannick Limmer · arXiv preprint",
+        "source_date": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.40924",
+        "finding": "On a simulated approval task, 8 of 32 baseline training runs failed to learn consistent checks. None failed when training included checks from other episodes.",
+        "relevance": "The simulation leaves deployment effectiveness untested."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Ramulus reported two proofs of a long-open geometry result",
+        "source": "Guanlin Mo et al. · arXiv preprint",
+        "source_date": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.41435",
+        "finding": "Agent teams reported the exact worst-case stretch factor for planar Delaunay triangulations. Solo agents using the same model only found looser upper bounds.",
+        "relevance": "The comparison leaves the advantage at matched cost untested."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Lab screening selected a two-enzyme system for glutathione",
+        "source": "Fan Ji et al. · Bioresource Technology study",
+        "source_date": "2026-12-25",
+        "url": "https://doi.org/10.1016/j.biortech.2026.136553",
+        "finding": "Model-guided screening sent 18 natural enzymes to lab testing. The selected pair achieved 92% combined molar yield of reduced and oxidized glutathione at 100 mL.",
+        "relevance": "The study demonstrates bench-scale ATP regeneration. Production-scale economics remain open."
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "Bohan’s Research Digest — December 27, 2026",
     "summary": "Today’s issue covers benchmark grading errors, coding swarm costs, and candidate selection for enzyme assays.",
