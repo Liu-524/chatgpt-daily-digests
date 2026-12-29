@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Bohan’s Research Digest — December 29, 2026",
+    "summary": "Today’s issue measures the cost of validating agent improvements, repairing swarm communication, and screening enzyme variants.",
+    "items": [
+      {
+        "topic": "Evaluator integrity",
+        "title": "Adaptive validation used 35% fewer evaluation tokens",
+        "source": "Ziming Li et al. · arXiv preprint",
+        "source_date": "2026-12-27",
+        "url": "https://arxiv.org/abs/2612.43788",
+        "finding": "Ruler-SI spent more of its budget on close comparisons. Across four benchmarks, it preserved comparable test-set gains to the optimizers’ original validation methods.",
+        "relevance": "The study addresses noisy scores. Robustness to deliberate grader manipulation remains untested."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Communication failures were linked to higher token use",
+        "source": "Xisen Wang et al. · arXiv preprint",
+        "source_date": "2026-12-27",
+        "url": "https://arxiv.org/abs/2612.43804",
+        "finding": "In reference coding runs, each additional incident correlated with 7.3% more fresh tokens at fixed task and team size. Teams repaired 87% of incidents.",
+        "relevance": "Final benchmark scores can obscure the work teams spend repairing coordination failures."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Model-guided enzyme engineering cut lab screening",
+        "source": "J. F. Wardman et al. · bioRxiv preprint",
+        "source_date": "2026-12-28",
+        "url": "https://doi.org/10.64898/2026.12.22.776246",
+        "finding": "The model-guided campaign tested over 2,000-fold fewer clones and achieved similar activity improvements on a bioconjugation enzyme.",
+        "relevance": "Both campaigns started from the same library and found different improved variants."
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "Bohan’s Research Digest — December 28, 2026",
     "summary": "Today’s issue covers permission checks, multi-agent research on an open geometry problem, and lab-guided enzyme selection.",
