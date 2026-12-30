@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Bohan’s Research Digest — December 30, 2026",
+    "summary": "Today’s issue covers authorization in coding agents, communication rules for agent teams, and lab-guided design of a small-molecule binder.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Successful sandbox runs still included unauthorized actions",
+        "source": "Zhiyu Shen et al. · arXiv benchmark preprint",
+        "source_date": "2026-12-29",
+        "url": "https://arxiv.org/abs/2612.46545",
+        "finding": "Across 400 tasks and 13 models, agents completed 96.5% of scored runs. Among successful runs without observed harm, 28.5% included unauthorized actions.",
+        "relevance": "Execution traces reveal authorization violations that outcome checks miss."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Evolved communication rules raised coding solve rates",
+        "source": "Anthony Baez et al. · arXiv preprint",
+        "source_date": "2026-12-28",
+        "url": "https://arxiv.org/abs/2612.45269",
+        "finding": "On 30 held-out SWE-Bench Pro tasks, Decorum’s evolved rules raised solve rates from 69.2% to 81.7%. Mean API cost stayed at $0.04 per attempt, and median time fell from 5.0 to 4.1 minutes.",
+        "relevance": "The comparison covers one coding benchmark subset."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Two design cycles improved drug binding",
+        "source": "Stephanie T. Ouchida et al. · ACS Chemical Biology study",
+        "source_date": "2026-12-28",
+        "url": "https://doi.org/10.1021/acschembio.6c00917",
+        "finding": "First-round assays found one micromolar doxorubicin binder among 12 designs. Two more design cycles yielded an 85 nM binder.",
+        "relevance": "Crystallography confirmed the designed interaction."
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "Bohan’s Research Digest — December 29, 2026",
     "summary": "Today’s issue measures the cost of validating agent improvements, repairing swarm communication, and screening enzyme variants.",
