@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Bohan’s Research Digest — December 31, 2026",
+    "summary": "Today’s issue covers training agents to follow rules, coding-agent handoffs, and lab tests of designed carbon-fixing enzymes.",
+    "items": [
+      {
+        "topic": "Agent alignment",
+        "title": "Filtered training logs improved rule-following",
+        "source": "Igor Buzhinsky · arXiv preprint",
+        "source_date": "2026-12-30",
+        "url": "https://arxiv.org/abs/2612.48328",
+        "finding": "On a simulated order desk, removing blocked calls from successful training traces raised compliant task completion from 60% to 82% when the runtime shield was off.",
+        "relevance": "The study measures whether agents learned rules independently of the shield."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Coding handoffs lowered estimated model costs",
+        "source": "KaChun Mok et al. · arXiv preprint",
+        "source_date": "2026-12-30",
+        "url": "https://arxiv.org/abs/2612.47866",
+        "finding": "CATOM cut estimated model-call costs by 33.7–79.6% versus the pricier solo agent on two coding benchmarks.",
+        "relevance": "Resolve rates rose in three settings, tied in one, and fell in four."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Three of five designed RuBisCO candidates were active",
+        "source": "A. E. Braun et al. · bioRxiv preprint",
+        "source_date": "2026-12-28",
+        "url": "https://doi.org/10.64898/2026.12.22.776181",
+        "finding": "The team shortlisted five candidates from over 1.7 million generated sequences. Two reached apparent turnover rates comparable to a natural bacterial enzyme.",
+        "relevance": "Performance in plants remains untested."
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "Bohan’s Research Digest — December 30, 2026",
     "summary": "Today’s issue covers authorization in coding agents, communication rules for agent teams, and lab-guided design of a small-molecule binder.",
