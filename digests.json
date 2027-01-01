@@ -1,5 +1,39 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Bohan’s Research Digest — January 1, 2027",
+    "summary": "Today’s issue covers safety checks for self-improving agents, early detection of handoff failures, and lab-guided enzyme optimization.",
+    "items": [
+      {
+        "topic": "Agent oversight",
+        "title": "Adversarial validation reduced unsafe selections",
+        "source": "Jihun Hamm et al. · arXiv preprint",
+        "source_date": "2026-12-30",
+        "url": "https://arxiv.org/abs/2612.47508",
+        "finding": "Across 43 programming tasks, SAGA selected an unsafe candidate in 5.6–13.9% of rounds versus 27.9% with a fixed test suite.",
+        "relevance": "The experiment used a finite pool of candidate programs. Open-ended agent edits remain untested."
+      },
+      {
+        "topic": "Distributed agents",
+        "title": "Handoff checks flagged downstream SQL failures early",
+        "source": "Ruiyang Huang et al. · arXiv preprint",
+        "source_date": "2026-12-31",
+        "url": "https://arxiv.org/abs/2612.51150",
+        "finding": "GraphMeta compared equivalent versions of agent handoffs and predicted 51 of 152 later SQL failures on MaDI-Bench, versus eight from simple reruns.",
+        "relevance": "The benchmark measures how early teams can catch errors before generating code."
+      },
+      {
+        "topic": "Protein design",
+        "title": "Four lab rounds yielded a selective enzyme",
+        "source": "Fengxi Li et al. · Angewandte Chemie study",
+        "source_date": "2026-12-30",
+        "url": "https://doi.org/10.1002/anie.4790877",
+        "finding": "MUSE used assay feedback to prioritize variants, finding a ketoreductase with 99% enantiomeric excess after testing 140 variants.",
+        "relevance": "Two further lab campaigns recovered known optima within 108 and 92 variants."
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "Bohan’s Research Digest — December 31, 2026",
     "summary": "Today’s issue covers training agents to follow rules, coding-agent handoffs, and lab tests of designed carbon-fixing enzymes.",
